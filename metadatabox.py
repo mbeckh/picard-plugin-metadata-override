@@ -49,8 +49,8 @@ _NEW_VALUE_COLUMN = 2
 def _monkey_MetadataBox_update_tags(
     wrapped: Callable[[MetadataBox, bool, bool, DiffColors | None], TagDiff | None],
     self: MetadataBox,
-    new_selection: bool = True,  # ruff: ignore[boolean-default-value-positional-argument, boolean-type-hint-positional-argument]
-    drop_album_caches: bool = False,  # ruff: ignore[boolean-default-value-positional-argument, boolean-type-hint-positional-argument]
+    new_selection: bool = True,  # ruff: ignore[boolean-positional-parameter-default, boolean-annotated-positional-parameter]
+    drop_album_caches: bool = False,  # ruff: ignore[boolean-positional-parameter-default, boolean-annotated-positional-parameter]
     diff_colors: DiffColors | None = None,
 ) -> TagDiff | None:
     global _overrides
