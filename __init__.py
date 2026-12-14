@@ -127,8 +127,8 @@ def _monkey_Album_finalize_loading_album(wrapped: Callable[[Album], None], self:
 def _monkey_File_update(
     wrapped: Callable[[File, bool, bool], None],
     self: File,
-    signal: bool = True,  # ruff: ignore[boolean-default-value-positional-argument, boolean-type-hint-positional-argument]
-    update_selection: bool = True,  # ruff: ignore[boolean-default-value-positional-argument, boolean-type-hint-positional-argument]
+    signal: bool = True,  # ruff: ignore[boolean-positional-parameter-default, boolean-annotated-positional-parameter]
+    update_selection: bool = True,  # ruff: ignore[boolean-positional-parameter-default, boolean-annotated-positional-parameter]
 ) -> None:
     """Apply overrides."""
     if _enabled:
